@@ -243,3 +243,8 @@ table.simple th { font-size: .8rem; text-transform: uppercase; letter-spacing: .
 .hc-table { margin-top: 14px; font-size: .9rem; }
 .hc-table summary { cursor: pointer; color: var(--accent); font-weight: 500; }
 @media (max-width: 420px) { .chart-fig { padding: 18px 14px 14px; } .hc-row.util, .hc-row.wide { grid-template-columns: 84px 1fr 62px; } }
+
+/* v5: dashboard image in hero */
+a.hero-img { display: block; border: 1px solid var(--line); background: #fff; transition: transform .2s, box-shadow .2s; }
+a.hero-img:hover { transform: translateY(-3px); }
+a.hero-img img { aspect-ratio: auto; object-fit: contain; }
